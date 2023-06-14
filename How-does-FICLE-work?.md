@@ -8,9 +8,16 @@ In aiming to comprehensively characterise the complexity of long-read data at a 
 
 ### <a name="flattens"></a>1. flattens gene reference annotations
 FICLE parses through the reference transcript annotations at a gene level to create one collapsed reference annotation. The collapsed reference annotation reassigns the numbering of exon based on the coordinates of the start and end sites. 
+<p align="center">
+<img src="https://github.com/SziKayLeung/FICLE/assets/33493350/55e85532-5de9-46c1-955b-66758e693779" width="500" height="250">
+</p>
 
 ### <a name="classifies"></a>2. classifies exons from long-read transcripts by splicing events
 FICLE next assigns a classification to each exon for each associated transcript, by comparing its start and end site coordinates to each exon in the collapsed reference annotation.
+<p align="center">
+<img src="https://github.com/SziKayLeung/FICLE/assets/33493350/e71cc9b6-ce1c-4d93-acd1-c1c0092ed76f" width="600" height="600">
+</p>
+
 The classifications are of the following:
 | Type                  | Description                                                                                            |
 | --------------------- | ------------------------------------------------------------------------------------------------------ |
