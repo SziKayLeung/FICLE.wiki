@@ -3,6 +3,7 @@
 * [Dependencies](#Dependencies)
 * [Installation](#Installation)
 * [Pre-requisites](#Pre-requisites)
+* [Getting ready](#getting-ready)
 * [FICLE arguments and usage](#ficle-arguments)
 
 
@@ -30,8 +31,8 @@ External:
 3. Create a conda environment using the FICLE.conda_env.yml script available in the main FICLE folder:
 ```
 cd FICLE
-conda env create -f FICLE.conda_env.yml
-source activate FICLE.env
+conda env create -f ficle.condaEnv.yml
+source activate ficle
 ```
 
 ### Pre-requisites
@@ -50,9 +51,24 @@ cpat.py -x Mouse_Hexamer.tsv -d Mouse_logitModel.RData -g <path/to/longRead.fast
 4. Generate a bed file from the long-read-derived GTF.
 ```
 gtfToGenePred <path/to/longRead.gtf> longRead.genePred
-genePredToBed longRead.genePred > longRead.bed12
+genePredToBed longRead.genePred longRead.bed12
 sort -k1,1 -k2,2n longRead.bed12 > longRead_sorted.bed12
 ```
+
+### <a name="getting-ready"></a>Getting ready
+Before running FICLE, you will need to:
+1. Activate the ficle conda environment:
+```
+-bash-4.2$ source activate ficle
+(ficle)-bash-4.2$
+```
+2. Add scripts to path:
+```
+-bash-4.2$ FICLE_ROOT=<path/to/cloned/github/FICLE/>
+-bash-4.2$ export PATH=$PATH:${FICLE_ROOT}
+-bash-4.2$ export PATH=$PATH:${FICLE_ROOT}/reference
+```
+
 
 ### <a name="ficle-arguments"></a>FICLE arguments and usage
 
