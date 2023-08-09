@@ -118,5 +118,5 @@ ficle.py --gene=App \
     --input_gtf=<path/to/longRead.gtf>  \
     ---input_class=<path/to/SQANTI_classificiation.txt> \
     --cpat=<path/to/cpat_ORF_prob.best.tsv>  \
-    --o_dir=<path/to/output/directory>
+    --output_dir=<path/to/output/directory>
 ```
