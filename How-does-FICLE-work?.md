@@ -26,10 +26,10 @@ The classifications are of the following:
 | Extended A5'          | Identical end site, but a greater (> 10bp) start site to the known reference exon              |
 | Truncated A3'         | Identical start site, but a smaller (> 10bp) end site to the known reference exon                        |
 | Extended A3'          | Identical start site, but a greater (> 10bp) end site to the known reference exon              |
-| Intron Retention      | Complete intron is retained with matching start site and downstream end site of another reference exon |
-| Exon skipping         | The reference exon(s) is not detected in the transcript of interest                                     |
-| Alternative Promoter  | The first exon detected for the transcript of interest is not recorded as the first exon in any of the reference transcripts |
-| Alternative Terminator | The last exon detected for the transcript of interest is not recorded as the last exon in any of the reference transcripts |
+| Intron retention (IR)      | Complete intron is retained with matching start site and downstream end site of another reference exon |
+| Exon skipping (ES)         | The reference exon(s) is not detected in the transcript of interest                                     |
+| Alternative promoter (AP)  | The first exon detected for the transcript of interest is not recorded as the first exon in any of the reference transcripts |
+| Alternative terminator (AT) | The last exon detected for the transcript of interest is not recorded as the last exon in any of the reference transcripts |
 | Novel Exon            | The exon of interest does not match any of the reference exons                                         |
 
 
