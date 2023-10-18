@@ -1,6 +1,6 @@
 As a result of [running FICLE](https://github.com/SziKayLeung/FICLE/wiki/Running-FICLE), the tool will create a series of output files in the specified directory (--output_dir or -o flag in the FICLE script) (**Figure 1**).
 
-![FICLE_output](https://github.com/SziKayLeung/FICLE/assets/33493350/5111b935-644c-434a-b129-7f021c79f0ce)
+![FICLE_output](https://github.com/SziKayLeung/FICLE/assets/33493350/392189b6-b6ce-47ad-af2f-6ec9ca0710ad)
 <figcaption aria-hidden="true"> Figure 1 : Shown is a tree view of the output files generated from FICLE to characterise one gene of interest. </figcaption>
 
 ## Table of Contents
