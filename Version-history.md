@@ -1,0 +1,1 @@
+This page contains a detailed time-aware (DD/MM/YYYY) account of FICLE releases (v.1.2) and the new features and changes introduced in each of them.
